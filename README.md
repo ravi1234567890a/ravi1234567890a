@@ -1,6 +1,6 @@
 # Hi, I'm Ravi
 
-I'm a college student who builds machine learning, graphics and simulation projects, plus small robotics and embedded builds.
+I'm a student who builds machine learning, graphics and simulation projects, plus small robotics and embedded builds.
 
 ## Written by me
 - **[RaviGPT](https://github.com/ravi1234567890a/Ravigpt):** a GPT-style language model I wrote in PyTorch and trained from scratch on FineWeb-Edu.
